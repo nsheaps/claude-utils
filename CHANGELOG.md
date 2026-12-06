@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.12.402](https://github.com/nsheaps/claude-utils/compare/v0.12.401...v0.12.402) (2026-12-06)
+
+### Maintenance
+
+* **deps:** update dependency oxlint to ~1.92.0 ([#578](https://github.com/nsheaps/claude-utils/issues/578)) ([da31771](https://github.com/nsheaps/claude-utils/commit/da3177178c0d605680b0d3b63f0ce03b2c3d5b49))
+
 ## [0.12.401](https://github.com/nsheaps/claude-utils/compare/v0.12.400...v0.12.401) (2026-12-06)
 
 ### Bug Fixes

@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.12.405](https://github.com/nsheaps/claude-utils/compare/v0.12.404...v0.12.405) (2026-12-10)
+
+### Bug Fixes
+
+* **deps:** update all patch updates ([#580](https://github.com/nsheaps/claude-utils/issues/580)) ([edb8b8f](https://github.com/nsheaps/claude-utils/commit/edb8b8f9db7f84bb27110ab0fed2a115d6d9384f)), references [#8203](https://github.com/nsheaps/claude-utils/issues/8203) [#8203](https://github.com/nsheaps/claude-utils/issues/8203)
+
 ## [0.12.404](https://github.com/nsheaps/claude-utils/compare/v0.12.403...v0.12.404) (2026-12-10)
 
 ### Maintenance

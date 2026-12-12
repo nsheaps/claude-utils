@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.12.406](https://github.com/nsheaps/claude-utils/compare/v0.12.405...v0.12.406) (2026-12-12)
+
+### Maintenance
+
+* **deps:** update dependency prettier to ~3.10.0 ([#581](https://github.com/nsheaps/claude-utils/issues/581)) ([219df51](https://github.com/nsheaps/claude-utils/commit/219df51c4df6520812a1dd01ee38c0c19f6e8bf9))
+
 ## [0.12.405](https://github.com/nsheaps/claude-utils/compare/v0.12.404...v0.12.405) (2026-12-10)
 
 ### Bug Fixes

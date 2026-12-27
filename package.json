@@ -22,7 +22,7 @@
   "devDependencies": {
     "@release-it/conventional-changelog": "^12.0.0",
     "@types/node": "~26.6.0",
-    "nx": "~24.0.0",
+    "nx": "~24.1.0",
     "oxlint": "~1.95.0",
     "prettier": "~3.10.0",
     "release-it": "^21.0.0",

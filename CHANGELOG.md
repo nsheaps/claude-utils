@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.12.417](https://github.com/nsheaps/claude-utils/compare/v0.12.416...v0.12.417) (2026-12-27)
+
+### Maintenance
+
+* **deps:** update dependency nx to ~24.1.0 ([#594](https://github.com/nsheaps/claude-utils/issues/594)) ([f96524f](https://github.com/nsheaps/claude-utils/commit/f96524f3fe9100ae1195af3d5826fec504dda664)), references [#8203](https://github.com/nsheaps/claude-utils/issues/8203)
+
 ## [0.12.416](https://github.com/nsheaps/claude-utils/compare/v0.12.415...v0.12.416) (2026-12-25)
 
 ### Bug Fixes

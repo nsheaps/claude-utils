@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.12.418](https://github.com/nsheaps/claude-utils/compare/v0.12.417...v0.12.418) (2026-12-30)
+
+### Maintenance
+
+* **deps:** update node.js to >=26.14.0 ([#595](https://github.com/nsheaps/claude-utils/issues/595)) ([d88ccd4](https://github.com/nsheaps/claude-utils/commit/d88ccd47173512dd0f4b74883d098da26e29b44e)), references [#8203](https://github.com/nsheaps/claude-utils/issues/8203)
+
 ## [0.12.417](https://github.com/nsheaps/claude-utils/compare/v0.12.416...v0.12.417) (2026-12-27)
 
 ### Maintenance

@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.12.422](https://github.com/nsheaps/claude-utils/compare/v0.12.421...v0.12.422) (2027-01-01)
+
+### Maintenance
+
+* **deps:** update nsheaps/agents digest to 83352d1 ([#584](https://github.com/nsheaps/claude-utils/issues/584)) ([7b6d961](https://github.com/nsheaps/claude-utils/commit/7b6d961be55c16392e65b1a6f2a3194729591bd2))
+
 ## [0.12.421](https://github.com/nsheaps/claude-utils/compare/v0.12.420...v0.12.421) (2027-01-01)
 
 ### Bug Fixes
